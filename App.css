@@ -1,0 +1,570 @@
+:root {
+  --button-font: "Montserrat", sans-serif;
+  --median-font-size: 16px;
+  --large-font-size: 30px;
+  --small-font-size: 12px;
+}
+.div-App-background {
+  width: 100%;
+  height: 100vh;
+}
+.nav-bar-78 {
+  height: 8%;
+}
+/*------------------ SignUp Components ---------------*/
+.password-requirement {
+  font-size: small;
+  margin: 0;
+  list-style-type: none;
+  padding-left: 0;
+  color: rgb(168, 58, 58);
+}
+
+.signup-to-signin {
+  background-color: #3485f0;
+  margin-top: 10px;
+  border: black;
+}
+
+.form-label {
+  display: inline-block;
+  margin-bottom: 5px;
+  margin-top: 5px;
+}
+
+.signup-form {
+  width: 100%;
+  max-width: 330px;
+  padding: 15px;
+  margin: auto;
+  height: 100%;
+}
+
+.signup-password {
+  display: inline-block;
+  margin-top: 5px;
+}
+.submit-btn {
+  background-color: #3485f0;
+  margin-top: 15px;
+}
+/*------------------ SignUp Components end---------------*/
+
+/*------------------ NavigationBar Components ------------------*/
+.notification-badge {
+  background-color: rgb(168, 58, 58);
+  margin-left: 5px;
+  margin-right: 0px;
+}
+
+.nav-bar-78 {
+  height: 8%;
+}
+.navdropdown-email {
+  border-bottom: 2px solid black;
+}
+.navdropdown-change-password {
+  border-bottom: 2px solid black;
+}
+.notify-dropdown {
+  width: 240px;
+}
+
+.notify-delete {
+  float: right;
+}
+
+.div-notify-delete-nav-dropdown {
+  display: inline-block;
+  overflow: hidden;
+  width: 30px;
+  padding-bottom: 5px;
+  margin-left: 20px;
+}
+
+.dropdown-text {
+  display: inline-block;
+  text-align: left;
+  font-size: small;
+  width: 190px;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+
+.dropdown-time {
+  color: grey;
+}
+
+.dropdown-notification {
+  max-height: 230px;
+  width: 280px;
+  max-width: 280px;
+  overflow-y: scroll;
+}
+
+.nav-link:hover,
+.navbar-brand:hover {
+  color: pink !important;
+  transition: 0.4s;
+}
+
+.navbar-notification-span {
+  position: relative;
+}
+
+.navbar-notification-number {
+  position: absolute;
+  left: 16px;
+  top: 7px;
+  width: 12px;
+  height: 12px;
+  background-color: red;
+  font-size: xx-small;
+  border-radius: 50%;
+  text-align: center;
+}
+ 
+.nav-bar-username {
+  margin-left: 5px;
+}
+
+/*------------------ NavigationBar Components end---------------*/
+
+/*------------------ HomePage Components ---------------*/
+.navbar-dark .navbar-nav .nav-link {
+  color: white;
+}
+.navbar-dark .navbar-brand {
+  color: white;
+}
+.navbar-dark .navbar-brand:hover,
+.navbar-dark .navbar-nav .nav-link:hover {
+  color: black;
+  transition: 0.4s;
+}
+
+h1 {
+  text-shadow: 2px 3px 0px rgba(150, 150, 150, 0.7);
+}
+
+body .bg-dark {
+  /* color: rgb(43, 47, 49); */
+  margin-bottom: 0px;
+  background-color: #3485f0 !important;
+  /* box-shadow: 10px 10px 5px 5px rgba(43, 47, 49, 1); */
+}
+/*------------------ HomePage Components End ---------------*/
+
+/*------------------ Profile SideBar Components ---------------*/
+.profile-side-bar {
+  width: 240px !important;
+}
+.pro-sidebar {
+  height: 50vh !important;
+}
+.pro-sidebar > .pro-sidebar-inner {
+  width: 80% !important;
+  flex-direction: unset;
+  /* height: 70vh; */
+}
+.pro-sidebar > .pro-sidebar-inner > .pro-sidebar-layout {
+  background-color: #f2eda2;
+  width: 250px !important;
+}
+.pro-sidebar .pro-menu .pro-menu-item > .pro-inner-item > .pro-item-content {
+  font-size: 20px;
+  text-align: center;
+  color: black;
+}
+
+.pro-sidebar .pro-menu .pro-menu-item:hover {
+  background-color: rgb(208, 218, 157);
+  transition: 0.4s;
+}
+
+.pro-sidebar > .pro-sidebar-inner > .pro-sidebar-layout .pro-sidebar-header {
+  border-bottom: 2px solid black !important;
+  color: black;
+  margin-top: 5px;
+  padding-top: 5px;
+  padding-bottom: 5px;
+}
+
+/*------------------ Profile SideBar Components End ---------------*/
+
+footer {
+  height: 30px;
+  position: absolute;
+  color: aliceblue;
+  left: 0;
+  bottom: 0;
+  right: 0;
+  text-align: center;
+  background-color: rgb(31, 30, 30);
+}
+
+/*------------------ Contact Components ---------------*/
+.rectangle {
+  display: inline-block;
+  overflow-x: hidden;
+  overflow-y: auto;
+  width: 15vw;
+  height: 92%;
+  background: white;
+  /* white-space: nowrap; */
+  /* margin: 0px;
+  padding: 0px; */
+  /* border: medium; */
+  /* border-right: 2px solid black; */
+  /* border-right-width: 2px; */
+}
+
+.btn-friend {
+  /* max-width: 15vw; */
+  width: 15vw;
+}
+
+.contact-header {
+  height: 40px;
+  background: chocolate;
+  margin: auto;
+}
+
+.plus {
+  color: white;
+  background-color: chocolate;
+  float: right;
+  height: 40px;
+  width: 40px;
+  border-color: chocolate;
+  border-radius: 0px;
+}
+.plus:hover {
+  background-color: black;
+  border-color: black;
+}
+
+.minus {
+  background-color: chocolate;
+  color: white;
+  float: left;
+  height: 40px;
+  width: 40px;
+  border-color: chocolate;
+  border-radius: 0px;
+}
+.minus:hover {
+  background-color: black;
+  border-color: black;
+}
+.serch-contact-background {
+  background-color: #3485f0;
+  padding-top: 8px;
+  padding-bottom: 8px;
+}
+.search-contact {
+  width: 100%;
+  height: 40px;
+}
+.export-contact {
+  position: fixed;
+}
+.search-bar {
+  width: 600px;
+  height: 35px;
+  border-radius: 6px;
+}
+
+.search-form {
+  text-align: center;
+  margin-top: 50px;
+  padding-bottom: 40px;
+  margin-left: 28%;
+  margin-right: 28%;
+  border-bottom: 2px solid rgb(174, 174, 172);
+}
+
+.btn-search {
+  width: 40px;
+  height: 40px;
+  background-color: coral;
+  margin: 0px;
+}
+
+.centered {
+  text-align: center;
+  margin-top: 120px;
+}
+
+.search-results {
+  width: 500px;
+  max-height: calc(100vh - 430px);
+  min-height: 100px;
+  overflow: auto;
+  overflow-x: hidden;
+  text-align: center;
+
+  margin: auto;
+  margin-top: 50px;
+  position: absolute;
+  left: 0;
+  right: 0;
+}
+.search-results-1 {
+  width: 500px;
+  max-height: calc(100vh - 630px);
+  min-height: 100px;
+  overflow: auto;
+  overflow-x: hidden;
+  text-align: center;
+
+  margin: auto;
+  margin-top: 50px;
+  position: absolute;
+  left: 0;
+  right: 0;
+}
+
+.requests-list-received {
+  width: 300px;
+  background-color: cornflowerblue;
+  height: calc(100vh - 300px);
+  overflow: auto;
+  text-align: center;
+  display: inline-block;
+  margin: auto;
+  margin-left: 30px;
+}
+
+.btn-searchResult {
+  width: 500px;
+}
+
+.not-found {
+  margin-top: 50px;
+}
+
+.search-detailed-center {
+  width: 180px;
+  display: inline;
+  border-radius: 10px;
+}
+
+.search-detailed-left {
+  width: 180px;
+  display: inline;
+  float: right;
+  border-radius: 10px;
+}
+
+.search-detailed-right {
+  width: 180px;
+  display: inline;
+  float: left;
+  border-radius: 10px;
+}
+
+.search-form-detailed {
+  width: 100%;
+  margin-top: 50px;
+}
+
+.div-search-bottom-line {
+  padding-bottom: 40px;
+  border-bottom: 2px solid rgb(174, 174, 172);
+  margin-left: 24%;
+  margin-right: 24%;
+}
+
+.btn-search-detailed {
+  display: block;
+  width: 140px;
+  background-color: rgba(255, 255, 255, 1);
+  color: black;
+  margin: auto;
+  margin-top: 50px;
+  left: 0;
+  right: 0;
+}
+
+.btn-search-detailed:hover {
+  background-color: black;
+}
+
+.btn-request {
+  width: 200px;
+  height: 50px;
+  background-color: mediumslateblue;
+}
+
+.btn-accept {
+  width: 50px;
+  height: 50px;
+}
+
+.btn-request-sent {
+  width: 250px;
+  height: 50px;
+  background-color: mediumslateblue;
+}
+
+.div-contact {
+  display: flex;
+}
+
+.note-input {
+  width: 200px;
+  height: 200px;
+  margin-left: 10px;
+  margin-right: 10px;
+}
+
+/*------------------ Contact Components end ---------------*/
+
+/*------------------ profileDisplay Components -------------*/
+.profile-display-line {
+  margin-top: 45px;
+  font-size: 28px;
+  text-align: left;
+}
+
+.profile-display-value {
+  margin-left: 30px;
+  margin-top: 45px;
+  font-size: 28px;
+  text-align: left;
+}
+
+.profile-display-bar {
+  text-align: left;
+  font-size: 28px;
+  background-color: skyblue;
+  margin-top: 40px;
+}
+
+.profile-display-header {
+  text-align: left;
+  font-size: 72px;
+  margin-top: 10px;
+  font-family: "Comic Sans MS";
+}
+
+.profile-display-edit-btn {
+  border-radius: 20px;
+
+  height: 42px;
+  float: right;
+  background-color: mediumslateblue;
+}
+
+.profile-display-inner-container {
+  margin-right: 20px;
+}
+
+.profile-display-p {
+  margin-top: 40px;
+  width: 100%;
+  text-align: center;
+  word-break: break-all;
+  white-space: pre-line;
+}
+
+.profile-display-contact-line {
+  margin-top: 45px;
+  font-size: 28px;
+  margin-left: 280px;
+}
+
+.profile-display-contact-value {
+  margin-top: 45px;
+  font-size: 28px;
+}
+.profile-display-icon-btn {
+  margin-left: 0px;
+  align-self: center;
+
+  height: 90%;
+  width: 70%;
+  text-align: center;
+  background-color: mediumslateblue;
+}
+
+.profile-display-formgroup {
+  text-align: left;
+  padding-top: 10px;
+}
+
+.profile-display-note-input {
+  height: 200px;
+  white-space: pre-line;
+}
+
+.profile-display-change-btn {
+  margin-left: 0px;
+  align-self: center;
+  border-radius: 20px;
+  height: 32px;
+
+  text-align: center;
+  background-color: mediumslateblue;
+}
+
+/******************** ProfileDisplay Components END ********************/
+
+/******************** ChangeIcon Components  ********************/
+.change-icon-btn-frame {
+  margin-top: 40px;
+  height: 160px;
+  width: 160px;
+  align-items: justify;
+  background-color: skyblue;
+}
+
+.change-icon-btn-save {
+  height: 60px;
+  width: 140px;
+  text-align: justify;
+  background-color: mediumslateblue;
+}
+
+.change-icon-line {
+  margin-top: 40px;
+}
+
+/************************** ChangeIcon Components END***************************/
+
+.div-loading-background {
+  width: 100%;
+  height: 100%;
+  background-color: #5e7987;
+  opacity: 0.5;
+  z-index: 1500;
+  position: absolute;
+  top: 0;
+}
+
+.animate-CandH-icon {
+  width: 450px;
+  height: 450px;
+  top: 50%;
+  left: 50%;
+  position: absolute;
+  margin-top: -225px;
+  margin-left: -225px;
+}
+
+.img-CandH-icon {
+  width: 450px;
+  height: 450px;
+  top: 50%;
+  left: 50%;
+  position: absolute;
+  margin-top: -225px;
+  margin-left: -225px;
+}
+
+.div-App-background {
+  width: 100%;
+  height: 100vh;
+}
